@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>mignon.</title>
+  <style>
+      @import url('https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Mrs+Sheppards&family=Oswald:wght@200..700&family=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+}
+section {
+  width: 100%;
+  height: 100vh;
+}
+
+#s1 {
+  position: relative;
+  width: 100%;
+  height: 10vh;
+  overflow-x: hidden;
+  background-color: #181a1a;
+}
+.dash {
+  position: absolute;
+  z-index: 1;
+  height: 2vh;
+  width: 100%;
+}
+.dearest {
+  position: absolute;
+  z-index: 1;
+  font-size: 2.7em;
+  font-weight: bold;
+  color: #F8A8C3;
+  top: 3%;
+  left: -1%;
+}
+
+#s2 {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 80vh;
+  justify-content: center;
+  align-items: center;
+  background-color: #181a1a;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+.wonyoung {
+  position: absolute;
+  z-index: 1;
+  width: 64%;
+  height: 59%;
+  border-radius: 13px;
+  border: black solid 2px;
+}
+.heart {
+  position: absolute;
+  z-index: 2;
+  width: 23%;
+  aspect-ratio: 1/1;
+  left: 4%;
+  bottom: 38%;
+  transform: rotate(-10deg);
+}
+.gift {
+  position: absolute;
+  z-index: 2;
+  width: 10%;
+  text-align: center;
+  font-family: Monospace;
+  font-size: 0.7em;
+  color: #181a1a;
+  font-weight: bold;
+  left: 11%;
+  bottom: 43.5%;
+  transform: rotate(-10deg);
+}
+.happy {
+  position: absolute;
+  z-index: 4;
+  color: white;
+  font-family: "Mrs Sheppards", cursive;
+  font-size: 2.7em;
+  left: 22%;
+  bottom: 38%;
+  padding-bottom: 1%;
+  transform: rotate(-10deg);
+}
+.monthly {
+  position: absolute;
+  z-index: 3;
+  color: #F8A8C3;
+  font-family: "Mrs Sheppards", cursive;
+  font-size: 3.3em;
+  left: 8%;
+  bottom: 31%;
+  transform: rotate(-10deg);
+}
+.anniversary {
+  position: absolute;
+  z-index: 5;
+  color: white;
+  font-family: "Mrs Sheppards", cursive;
+  font-size: 2.5em;
+  left: 10%;
+  bottom: 28%;
+  transform: rotate(-10deg);
+}
+.minitext {
+  position: absolute;
+  z-index: 6;
+  color: white;
+  font-family: Monospace;
+  font-size: 0.7em;
+  right: 19%;
+  top: 18%;
+}
+.minitext2 {
+  position: absolute;
+  z-index: 7;
+  color: white;
+  text-align: left;
+  font-family: Monospace;
+  font-size: 0.7em;
+  width: 15%;
+  right: 2%;
+  bottom: 21%;
+}
+
+#s3 {
+  position: relative;
+  width: 100%;
+  height: 10vh;
+  overflow-x: hidden;
+  background-color: #181a1a;
+}
+.dash2 {
+  position: absolute;
+  z-index: 1;
+  height: 2vh;
+  width: 100%;
+  bottom: 0;
+}
+.alestar {
+  position: absolute;
+  z-index: 1;
+  font-size: 2.7em;
+  font-weight: bold;
+  color: #F8A8C3;
+  bottom: 3.5%;
+  right: -1%;
+}
+
+.reveal {
+    display: inline-block;
+    clip-path: inset(0 100% 0 0);
+    animation: curtainReveal 0.8s forwards;
+}
+.revealDown {
+  animation: revealDown 0.8s forwards;
+  clip-path: inset(0 0 100% 0);
+  display: inline-block;
+}
+.popIn {
+    display: inline-block;
+    opacity: 0;
+    animation: popIn 0.4s forwards;
+}
+.popInRotate {
+    display: inline-block;
+    opacity: 0;
+    animation: popInRotate 0.4s forwards;
+}
+.fadeIn {
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.6s; }
+.delay-4 { animation-delay: 1.0s; }
+
+.blank {
+  color: white;
+  opacity: 0%;
+}
+.pink {
+  color: #f8a8c3;
+}
+.blue {
+  color:#afe1fa;
+}
+
+@keyframes curtainReveal {
+    from {
+    clip-path: inset(0 100% 0 0);
+    }
+    to {
+    clip-path: inset(0 0 0 0);
+    }
+}
+@keyframes revealDown {
+  from {
+    clip-path: inset(0 0 100% 0);
+    opacity: 0;
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+}
+@keyframes popIn {
+    0% {
+   opacity: 0;
+    transform: scale(0.8);
+    }
+    100% {
+     opacity: 1;
+   transform: scale(1);
+    }
+}
+@keyframes popInRotate {
+    0% {
+   opacity: 0;
+    transform: scale(0.8) rotate(-10deg);
+    }
+    100% {
+     opacity: 1;
+   transform: scale(1) rotate(-10deg);
+    }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideInDown {
+  from { opacity: 0; transform: translateY(-15%); }
+  to { opacity: 1; transform: translateY (0); }
+}
+
+  </style>
+</head>
+<body>
+  <div id="group-one">
+    <section id="s1">
+      <img src="dashP.jpg" alt="" class="dash">
+      <p class="dearest">dearest</p>
+    </section>
+    <section id="s2">
+      <img src="wonyoung.jpg" alt="" class="wonyoung popIn">
+      
+      <img src="heartB.png" alt="" class="heart popInRotate">
+      <p class="gift popInRotate" id="to-group-2">letter for you</p>
+      
+      <p class="happy reveal delay-2">happy<span class="blank">.</span></p>
+      <p class="monthly reveal delay-3"><span class="blank">.</span>Monthly<span class="blank">.</span></p>
+      <p class="anniversary reveal delay-4">anniversary<span class="blank">.</span></p>
+      
+      <p class="minitext popIn">to the girl who has my whole heart:</p>
+      <p class="minitext2 popIn">i’m so lucky to have you by my side, month after month.</p>
+    </section>
+    <section id="s3">
+      <p class="alestar">alèstar</p>
+      <img src="dashP.jpg" alt="" class="dash2">
+    </section>
+  </div>
+</body>
+</html>
